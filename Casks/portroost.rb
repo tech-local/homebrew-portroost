@@ -2,10 +2,10 @@ cask "portroost" do
   version "1.1.1"
   sha256 "102aaffb4a79d8d10f0e39cd508527be8a4042fcd9065928e5da4fbc8fc9c7ae"
 
-  url "https://github.com/techlocal-accounts/homebrew-portroost/releases/download/v#{version}/PortRoost-#{version}-macOS.zip"
+  url "https://github.com/tech-local/homebrew-portroost/releases/download/v#{version}/PortRoost-#{version}-macOS.zip"
   name "PortRoost"
   desc "Monitor and control persistent local development servers"
-  homepage "https://github.com/techlocal-accounts/homebrew-portroost"
+  homepage "https://github.com/tech-local/homebrew-portroost"
 
   livecheck do
     url :url

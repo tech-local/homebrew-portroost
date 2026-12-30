@@ -4,7 +4,7 @@
 
 The supported public distribution path is a versioned GitHub Release installed through the Cask
 in this repository. The `homebrew-` repository prefix lets Homebrew expose the repository as the
-`techlocal-accounts/portroost` tap.
+`tech-local/portroost` tap.
 
 Homebrew recommends a Cask for native macOS applications and supports Casks in third-party taps.
 The release archive is immutable and pinned by SHA-256 in the tap.
@@ -34,11 +34,11 @@ The release archive is immutable and pinned by SHA-256 in the tap.
 
    ```bash
    brew audit --cask \
-     techlocal-accounts/portroost/portroost
+     tech-local/portroost/portroost
    brew style --cask \
-     techlocal-accounts/portroost/portroost
+     tech-local/portroost/portroost
    brew install --cask \
-     techlocal-accounts/portroost/portroost
+     tech-local/portroost/portroost
    brew uninstall --cask portroost
    ```
 
