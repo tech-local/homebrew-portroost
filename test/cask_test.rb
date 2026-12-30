@@ -9,7 +9,7 @@ checks = {
   "SHA-256 checksum"          => cask.match?(/^\s*sha256 "[0-9a-f]{64}"$/),
   "immutable GitHub release"  => cask.include?("/releases/download/v\#{version}/"),
   "single-repository release" => cask.include?(
-    "techlocal-accounts/homebrew-portroost/releases",
+    "tech-local/homebrew-portroost/releases",
   ),
   "released archive checksum" => cask.include?(
     'sha256 "102aaffb4a79d8d10f0e39cd508527be8a4042fcd9065928e5da4fbc8fc9c7ae"',

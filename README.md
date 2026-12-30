@@ -12,10 +12,10 @@ The public release channel is Homebrew. On versions that require tap trust, revi
 [Cask](Casks/portroost.rb) and approve that specific Cask before installing:
 
 ```bash
-brew tap techlocal-accounts/portroost
-brew trust --cask techlocal-accounts/portroost/portroost
+brew tap tech-local/portroost
+brew trust --cask tech-local/portroost/portroost
 brew install --cask \
-  techlocal-accounts/portroost/portroost
+  tech-local/portroost/portroost
 ```
 
 Releases are currently ad-hoc signed, so macOS will block the first launch. After trying to open
@@ -23,7 +23,7 @@ the app once, go to **System Settings → Privacy & Security** and choose **Open
 [Apple recommends](https://support.apple.com/en-ie/guide/mac-help/-mh40616/mac) overriding
 Gatekeeper only for software you trust; this manual step will disappear once Developer ID signing
 and notarization are configured. Versioned archives and checksums are also available from
-[GitHub Releases](https://github.com/techlocal-accounts/homebrew-portroost/releases).
+[GitHub Releases](https://github.com/tech-local/homebrew-portroost/releases).
 
 Requires macOS 14 or newer and Codex's `persistent-local-dev` runner.
 
